@@ -17,7 +17,7 @@ SVGs in `logo/`, with transparent PNG renders in `logo/png/` (same names; 1024x1
 | Text only | `megaswarm-text-light.svg` | `megaswarm-text-dark.svg` |
 | Badge with text | `megaswarm-logo-text-light.svg` | `megaswarm-logo-text-dark.svg` |
 
-`logo/png/megaswarm-github-avatar.png` is the dark badge on GitHub's dark background (`#0d1117`), 500x500, for the organisation avatar.
+`logo/png/megaswarm-github-avatar.png` (SVG source: `logo/megaswarm-github-avatar.svg`) is the simplified bee badge on Navy (`#0B1220`), 1024x1024, for the GitHub organisation avatar. It uses the bolder favicon artwork so it stays legible at the small sizes GitHub shows, and keeps the hexagon inside the circular crop.
 
 The mark is a bee with honeycomb-hex wings inside a hexagon badge; the swarm is the hex lattice. The SVGs are outlines, not live text.
 

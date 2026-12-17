@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-100 -100 200 200"><rect x="-100" y="-100" width="200" height="200" fill="#0B1220"/>
+  <defs><clipPath id="b"><ellipse cx="0" cy="12" rx="22" ry="32"/></clipPath></defs>
+  <polygon points="0,-78 67.5,-39 67.5,39 0,78 -67.5,39 -67.5,-39" fill="#0B1220" stroke="#3DDCFF" stroke-width="9" stroke-linejoin="round"/>
+  <g transform="rotate(30) scale(.95)">
+    <g fill="#3DDCFF" fill-opacity=".3" stroke="#3DDCFF" stroke-width="5" stroke-linejoin="round">
+      <polygon transform="translate(-29,-4) scale(1.1)" points="0,-18 15.6,-9 15.6,9 0,18 -15.6,9 -15.6,-9"/>
+      <polygon transform="translate(29,-4) scale(1.1)" points="0,-18 15.6,-9 15.6,9 0,18 -15.6,9 -15.6,-9"/>
+    </g>
+    <ellipse cx="0" cy="12" rx="22" ry="32" fill="#FFB020"/>
+    <g clip-path="url(#b)" fill="#0B1220"><rect x="-30" y="4" width="60" height="10"/><rect x="-30" y="22" width="60" height="10"/></g>
+    <circle cx="0" cy="-28" r="12" fill="#FFB020"/>
+  </g>
+</svg>
