@@ -23,12 +23,11 @@ The mark is a bee with honeycomb-hex wings inside a hexagon badge; the swarm is 
 
 ## Colours
 
-| Role | Dark mode | Light mode |
-| --- | --- | --- |
-| Primary (cyan) | `#3DDCFF` | `#0891B2` |
-| Accent (amber) | `#FFB020` | `#F59E0B` |
-| Text | `#F2F6FA` | `#0B1220` |
-| Background | `#0B1220` | `#FFFFFF` |
+See [`colors/`](colors/README.md): palette, light/dark pairings and contrast ratios.
+
+## Favicon
+
+See [`favicon/`](favicon/README.md): SVG, ICO, and PNG sizes.
 
 ## Font
 
