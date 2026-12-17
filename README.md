@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-Megaswarm brand assets.
+Megaswarm brand assets. See [`BRAND.md`](BRAND.md) for the brand guidelines.
 
 ## Logo
 
