@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" width="720" height="240" role="img" aria-label="megaswarm logo concept">
+  <rect width="720" height="240" rx="16" fill="#0B1220"/>
+  <!-- Mark: an "M" built from networked agents, with a swarm dispersing off the right edge -->
+  <g transform="translate(40,40)">
+    <g stroke="#3DDCFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <polyline points="20,140 20,40 70,100 120,40 120,140"/>
+    </g>
+    <!-- core nodes -->
+    <g fill="#3DDCFF">
+      <circle cx="20" cy="140" r="11"/>
+      <circle cx="20" cy="40" r="11"/>
+      <circle cx="70" cy="100" r="11"/>
+      <circle cx="120" cy="140" r="11"/>
+    </g>
+    <!-- lead agent -->
+    <circle cx="120" cy="40" r="13" fill="#FFB020"/>
+    <!-- dispersing swarm -->
+    <g fill="#3DDCFF">
+      <circle cx="146" cy="22" r="5" opacity=".8"/>
+      <circle cx="160" cy="52" r="4" opacity=".6"/>
+      <circle cx="150" cy="86" r="3.5" opacity=".5"/>
+      <circle cx="172" cy="34" r="3" opacity=".4"/>
+      <circle cx="168" cy="76" r="2.5" opacity=".3"/>
+    </g>
+  </g>
+  <!-- Wordmark -->
+  <text x="250" y="140" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="68" font-weight="700" letter-spacing="-1" fill="#F2F6FA">mega<tspan fill="#3DDCFF">swarm</tspan></text>
+  <text x="252" y="178" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="500" letter-spacing="4" fill="#7F8FA6">SWARM ROBOTICS · AGENTIC SWARMS</text>
+</svg>
